@@ -32,5 +32,5 @@ Deloitte Australia Data Analytics Virtual Experience – Forage
 
 ## Dashboard Preview
 
-![Deloitte Tableau Dashboard](Dashboard-Screenshot.png)
+![Deloitte Tableau Dashboard](Dashboard-screenshot.png)
 
