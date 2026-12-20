@@ -30,3 +30,7 @@ Gained practical exposure to data analysis, data visualisation, and communicatin
 ## Program
 Deloitte Australia Data Analytics Virtual Experience – Forage
 
+## Dashboard Preview
+
+![Deloitte Tableau Dashboard](Dashboard-Screenshot.png)
+
